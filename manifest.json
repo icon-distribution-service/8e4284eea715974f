@@ -1,7 +1,8 @@
 {
   "runtime": {
-    "path": "runtime/web-llm-0.2.89.bin",
-    "bytes": 6822309
+    "path": "runtime/web-llm-0.2.89.bin.gz",
+    "bytes": 2274133,
+    "gz": true
   },
   "models": {
     "fast": {
@@ -11,79 +12,95 @@
       ],
       "files": [
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/merges.txt",
           "name": "merges.txt",
-          "bytes": 466391
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/merges.txt.gz",
+          "bytes": 209361,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/mlc-chat-config.json",
           "name": "mlc-chat-config.json",
-          "bytes": 2021
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/mlc-chat-config.json.gz",
+          "bytes": 787,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/ndarray-cache.json",
           "name": "ndarray-cache.json",
-          "bytes": 124230
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/ndarray-cache.json.gz",
+          "bytes": 2961,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_0.bin",
           "name": "params_shard_0.bin",
-          "bytes": 33459840
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_0.bin.gz",
+          "bytes": 29190541,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_1.bin",
           "name": "params_shard_1.bin",
-          "bytes": 33200640
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_1.bin.gz",
+          "bytes": 29080219,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_2.bin",
           "name": "params_shard_2.bin",
-          "bytes": 33200640
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_2.bin.gz",
+          "bytes": 29049762,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_3.bin",
           "name": "params_shard_3.bin",
-          "bytes": 33200640
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_3.bin.gz",
+          "bytes": 29025921,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_4.bin",
           "name": "params_shard_4.bin",
-          "bytes": 33200640
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_4.bin.gz",
+          "bytes": 29094389,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_5.bin",
           "name": "params_shard_5.bin",
-          "bytes": 33200640
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_5.bin.gz",
+          "bytes": 29128078,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_6.bin",
           "name": "params_shard_6.bin",
-          "bytes": 4151040
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_6.bin.gz",
+          "bytes": 3638418,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/tensor-cache.json",
           "name": "tensor-cache.json",
-          "bytes": 124230
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/tensor-cache.json.gz",
+          "bytes": 2961,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/tokenizer.json",
           "name": "tokenizer.json",
-          "bytes": 2104556
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/tokenizer.json.gz",
+          "bytes": 583167,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/tokenizer_config.json",
           "name": "tokenizer_config.json",
-          "bytes": 3764
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/tokenizer_config.json.gz",
+          "bytes": 626,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/vocab.json",
           "name": "vocab.json",
-          "bytes": 800662
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/vocab.json.gz",
+          "bytes": 325755,
+          "gz": true
         }
       ],
       "lib": {
-        "path": "lib/SmolLM2-360M-Instruct-q4f16_1_cs1k-webgpu.wasm",
-        "bytes": 6612452
+        "name": "SmolLM2-360M-Instruct-q4f16_1_cs1k-webgpu.wasm",
+        "path": "lib/SmolLM2-360M-Instruct-q4f16_1_cs1k-webgpu.wasm.gz",
+        "bytes": 994836,
+        "gz": true
       }
     },
     "compat": {
@@ -91,84 +108,101 @@
       "features": [],
       "files": [
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/merges.txt",
           "name": "merges.txt",
-          "bytes": 466391
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/merges.txt.gz",
+          "bytes": 209361,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/mlc-chat-config.json",
           "name": "mlc-chat-config.json",
-          "bytes": 2021
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/mlc-chat-config.json.gz",
+          "bytes": 787,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/ndarray-cache-b16.json",
           "name": "ndarray-cache-b16.json",
-          "bytes": 122872
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/ndarray-cache-b16.json.gz",
+          "bytes": 3060,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/ndarray-cache.json",
           "name": "ndarray-cache.json",
-          "bytes": 124230
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/ndarray-cache.json.gz",
+          "bytes": 2954,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_0.bin",
           "name": "params_shard_0.bin",
-          "bytes": 33459840
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_0.bin.gz",
+          "bytes": 29208091,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_1.bin",
           "name": "params_shard_1.bin",
-          "bytes": 33200640
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_1.bin.gz",
+          "bytes": 29057378,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_2.bin",
           "name": "params_shard_2.bin",
-          "bytes": 33200640
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_2.bin.gz",
+          "bytes": 29023927,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_3.bin",
           "name": "params_shard_3.bin",
-          "bytes": 33200640
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_3.bin.gz",
+          "bytes": 28997518,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_4.bin",
           "name": "params_shard_4.bin",
-          "bytes": 33200640
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_4.bin.gz",
+          "bytes": 29061189,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_5.bin",
           "name": "params_shard_5.bin",
-          "bytes": 33200640
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_5.bin.gz",
+          "bytes": 29094942,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_6.bin",
           "name": "params_shard_6.bin",
-          "bytes": 4151040
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_6.bin.gz",
+          "bytes": 3635113,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/tensor-cache.json",
           "name": "tensor-cache.json",
-          "bytes": 124230
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/tensor-cache.json.gz",
+          "bytes": 2954,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/tokenizer.json",
           "name": "tokenizer.json",
-          "bytes": 2104556
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/tokenizer.json.gz",
+          "bytes": 583167,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/tokenizer_config.json",
           "name": "tokenizer_config.json",
-          "bytes": 3764
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/tokenizer_config.json.gz",
+          "bytes": 626,
+          "gz": true
         },
         {
-          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/vocab.json",
           "name": "vocab.json",
-          "bytes": 800662
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/vocab.json.gz",
+          "bytes": 325755,
+          "gz": true
         }
       ],
       "lib": {
-        "path": "lib/SmolLM2-360M-Instruct-q4f32_1_cs1k-webgpu.wasm",
-        "bytes": 6581364
+        "name": "SmolLM2-360M-Instruct-q4f32_1_cs1k-webgpu.wasm",
+        "path": "lib/SmolLM2-360M-Instruct-q4f32_1_cs1k-webgpu.wasm.gz",
+        "bytes": 993580,
+        "gz": true
       }
     },
     "smart": {
@@ -178,89 +212,107 @@
       ],
       "files": [
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/merges.txt",
           "name": "merges.txt",
-          "bytes": 1671853
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/merges.txt.gz",
+          "bytes": 704552,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/mlc-chat-config.json",
           "name": "mlc-chat-config.json",
-          "bytes": 2075
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/mlc-chat-config.json.gz",
+          "bytes": 796,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/ndarray-cache.json",
           "name": "ndarray-cache.json",
-          "bytes": 129391
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/ndarray-cache.json.gz",
+          "bytes": 4117,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_0.bin",
           "name": "params_shard_0.bin",
-          "bytes": 77791232
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_0.bin.gz",
+          "bytes": 70205669,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_1.bin",
           "name": "params_shard_1.bin",
-          "bytes": 32740608
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_1.bin.gz",
+          "bytes": 25767741,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_2.bin",
           "name": "params_shard_2.bin",
-          "bytes": 31866624
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_2.bin.gz",
+          "bytes": 27930520,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_3.bin",
           "name": "params_shard_3.bin",
-          "bytes": 33505024
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_3.bin.gz",
+          "bytes": 29390307,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_4.bin",
           "name": "params_shard_4.bin",
-          "bytes": 32000000
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_4.bin.gz",
+          "bytes": 28001346,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_5.bin",
           "name": "params_shard_5.bin",
-          "bytes": 31866624
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_5.bin.gz",
+          "bytes": 27945392,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_6.bin",
           "name": "params_shard_6.bin",
-          "bytes": 33505024
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_6.bin.gz",
+          "bytes": 29411754,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_7.bin",
           "name": "params_shard_7.bin",
-          "bytes": 32000000
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_7.bin.gz",
+          "bytes": 28042056,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_8.bin",
           "name": "params_shard_8.bin",
-          "bytes": 30097152
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_8.bin.gz",
+          "bytes": 26425242,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/tensor-cache.json",
           "name": "tensor-cache.json",
-          "bytes": 129391
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/tensor-cache.json.gz",
+          "bytes": 4117,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/tokenizer.json",
           "name": "tokenizer.json",
-          "bytes": 11422654
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/tokenizer.json.gz",
+          "bytes": 2059770,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/tokenizer_config.json",
           "name": "tokenizer_config.json",
-          "bytes": 9676
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/tokenizer_config.json.gz",
+          "bytes": 1542,
+          "gz": true
         },
         {
-          "path": "models/Qwen3-0.6B-q4f16_1-MLC/vocab.json",
           "name": "vocab.json",
-          "bytes": 2776833
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/vocab.json.gz",
+          "bytes": 1070343,
+          "gz": true
         }
       ],
       "lib": {
-        "path": "lib/Qwen3-0.6B-q4f16_1_cs1k-webgpu.wasm",
-        "bytes": 6561594
+        "name": "Qwen3-0.6B-q4f16_1_cs1k-webgpu.wasm",
+        "path": "lib/Qwen3-0.6B-q4f16_1_cs1k-webgpu.wasm.gz",
+        "bytes": 964263,
+        "gz": true
       }
     }
   }
