@@ -1,0 +1,267 @@
+{
+  "runtime": {
+    "path": "runtime/web-llm-0.2.89.bin",
+    "bytes": 6822309
+  },
+  "models": {
+    "fast": {
+      "id": "SmolLM2-360M-Instruct-q4f16_1-MLC",
+      "features": [
+        "shader-f16"
+      ],
+      "files": [
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/merges.txt",
+          "name": "merges.txt",
+          "bytes": 466391
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/mlc-chat-config.json",
+          "name": "mlc-chat-config.json",
+          "bytes": 2021
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/ndarray-cache.json",
+          "name": "ndarray-cache.json",
+          "bytes": 124230
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_0.bin",
+          "name": "params_shard_0.bin",
+          "bytes": 33459840
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_1.bin",
+          "name": "params_shard_1.bin",
+          "bytes": 33200640
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_2.bin",
+          "name": "params_shard_2.bin",
+          "bytes": 33200640
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_3.bin",
+          "name": "params_shard_3.bin",
+          "bytes": 33200640
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_4.bin",
+          "name": "params_shard_4.bin",
+          "bytes": 33200640
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_5.bin",
+          "name": "params_shard_5.bin",
+          "bytes": 33200640
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_6.bin",
+          "name": "params_shard_6.bin",
+          "bytes": 4151040
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/tensor-cache.json",
+          "name": "tensor-cache.json",
+          "bytes": 124230
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/tokenizer.json",
+          "name": "tokenizer.json",
+          "bytes": 2104556
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/tokenizer_config.json",
+          "name": "tokenizer_config.json",
+          "bytes": 3764
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f16_1-MLC/vocab.json",
+          "name": "vocab.json",
+          "bytes": 800662
+        }
+      ],
+      "lib": {
+        "path": "lib/SmolLM2-360M-Instruct-q4f16_1_cs1k-webgpu.wasm",
+        "bytes": 6612452
+      }
+    },
+    "compat": {
+      "id": "SmolLM2-360M-Instruct-q4f32_1-MLC",
+      "features": [],
+      "files": [
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/merges.txt",
+          "name": "merges.txt",
+          "bytes": 466391
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/mlc-chat-config.json",
+          "name": "mlc-chat-config.json",
+          "bytes": 2021
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/ndarray-cache-b16.json",
+          "name": "ndarray-cache-b16.json",
+          "bytes": 122872
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/ndarray-cache.json",
+          "name": "ndarray-cache.json",
+          "bytes": 124230
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_0.bin",
+          "name": "params_shard_0.bin",
+          "bytes": 33459840
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_1.bin",
+          "name": "params_shard_1.bin",
+          "bytes": 33200640
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_2.bin",
+          "name": "params_shard_2.bin",
+          "bytes": 33200640
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_3.bin",
+          "name": "params_shard_3.bin",
+          "bytes": 33200640
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_4.bin",
+          "name": "params_shard_4.bin",
+          "bytes": 33200640
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_5.bin",
+          "name": "params_shard_5.bin",
+          "bytes": 33200640
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/params_shard_6.bin",
+          "name": "params_shard_6.bin",
+          "bytes": 4151040
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/tensor-cache.json",
+          "name": "tensor-cache.json",
+          "bytes": 124230
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/tokenizer.json",
+          "name": "tokenizer.json",
+          "bytes": 2104556
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/tokenizer_config.json",
+          "name": "tokenizer_config.json",
+          "bytes": 3764
+        },
+        {
+          "path": "models/SmolLM2-360M-Instruct-q4f32_1-MLC/vocab.json",
+          "name": "vocab.json",
+          "bytes": 800662
+        }
+      ],
+      "lib": {
+        "path": "lib/SmolLM2-360M-Instruct-q4f32_1_cs1k-webgpu.wasm",
+        "bytes": 6581364
+      }
+    },
+    "smart": {
+      "id": "Qwen3-0.6B-q4f16_1-MLC",
+      "features": [
+        "shader-f16"
+      ],
+      "files": [
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/merges.txt",
+          "name": "merges.txt",
+          "bytes": 1671853
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/mlc-chat-config.json",
+          "name": "mlc-chat-config.json",
+          "bytes": 2075
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/ndarray-cache.json",
+          "name": "ndarray-cache.json",
+          "bytes": 129391
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_0.bin",
+          "name": "params_shard_0.bin",
+          "bytes": 77791232
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_1.bin",
+          "name": "params_shard_1.bin",
+          "bytes": 32740608
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_2.bin",
+          "name": "params_shard_2.bin",
+          "bytes": 31866624
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_3.bin",
+          "name": "params_shard_3.bin",
+          "bytes": 33505024
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_4.bin",
+          "name": "params_shard_4.bin",
+          "bytes": 32000000
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_5.bin",
+          "name": "params_shard_5.bin",
+          "bytes": 31866624
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_6.bin",
+          "name": "params_shard_6.bin",
+          "bytes": 33505024
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_7.bin",
+          "name": "params_shard_7.bin",
+          "bytes": 32000000
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_8.bin",
+          "name": "params_shard_8.bin",
+          "bytes": 30097152
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/tensor-cache.json",
+          "name": "tensor-cache.json",
+          "bytes": 129391
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/tokenizer.json",
+          "name": "tokenizer.json",
+          "bytes": 11422654
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/tokenizer_config.json",
+          "name": "tokenizer_config.json",
+          "bytes": 9676
+        },
+        {
+          "path": "models/Qwen3-0.6B-q4f16_1-MLC/vocab.json",
+          "name": "vocab.json",
+          "bytes": 2776833
+        }
+      ],
+      "lib": {
+        "path": "lib/Qwen3-0.6B-q4f16_1_cs1k-webgpu.wasm",
+        "bytes": 6561594
+      }
+    }
+  }
+}
